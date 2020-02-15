@@ -42,8 +42,8 @@ POIs are fixed points of interest, and can be attached to any location. They are
 * Rogue
 * Evaporating
 
-SATELLITE
+## SATELLITE
 * Moon
 
-ASTEROID_FIELD
+## ASTEROID_FIELD
 * System Cluster
